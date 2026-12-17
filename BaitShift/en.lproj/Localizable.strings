@@ -1,0 +1,311 @@
+/* Navigation */
+"nav.home" = "Home";
+"nav.settings" = "Settings";
+"nav.analytics" = "Analytics";
+"nav.scanner" = "Scanner";
+"nav.journal" = "Journal";
+
+/* Tabs */
+"tab.home" = "Home";
+"tab.journal" = "Journal";
+"tab.scanner" = "Scanner";
+"tab.analytics" = "Analytics";
+"tab.settings" = "Settings";
+
+/* Home */
+"home.greeting" = "Welcome";
+"home.conditions" = "Current Conditions";
+"home.start_session" = "Start Fishing Session";
+"home.recent_sessions" = "Recent Sessions";
+"home.top_lures" = "Top Lures";
+"home.catches" = "catches";
+
+/* Time */
+"time.dawn" = "Dawn";
+"time.morning" = "Morning";
+"time.midday" = "Midday";
+"time.day" = "Day";
+"time.afternoon" = "Afternoon";
+"time.evening" = "Evening";
+"time.night" = "Night";
+"time.dusk" = "Dusk";
+
+/* Season */
+"season.spring" = "Spring";
+"season.summer" = "Summer";
+"season.autumn" = "Autumn";
+"season.winter" = "Winter";
+
+/* Pressure */
+"pressure.trend.rising" = "Rising";
+"pressure.trend.stable" = "Stable";
+"pressure.trend.falling" = "Falling";
+"pressure.trend.rapid_drop" = "Rapid Drop";
+"pressure.trend.drop" = "Dropping";
+"pressure.trend.rise" = "Rising";
+"pressure.trend.rapid_rise" = "Rapid Rise";
+"pressure.trend.unknown" = "Unknown";
+
+/* Species */
+"species.pike" = "Pike";
+"species.perch" = "Perch";
+"species.zander" = "Zander";
+"species.catfish" = "Catfish";
+"species.carp" = "Carp";
+"species.trout" = "Trout";
+"species.bass" = "Bass";
+"species.bream" = "Bream";
+"species.chub" = "Chub";
+"species.asp" = "Asp";
+"species.barbel" = "Barbel";
+"species.other" = "Other";
+
+/* Water Type */
+"water.lake" = "Lake";
+"water.river" = "River";
+"water.pond" = "Pond";
+"water.reservoir" = "Reservoir";
+"water.stream" = "Stream";
+"water.canal" = "Canal";
+"water.delta" = "Delta";
+
+/* Water Clarity */
+"water.clarity.clear" = "Clear";
+"water.clarity.murky" = "Murky";
+"water.clarity.turbid" = "Turbid";
+"water.clarity.colored" = "Colored";
+
+/* Fishing Style */
+"style.spinning" = "Spinning";
+"style.float" = "Float";
+"style.bottom" = "Bottom";
+"style.trolling" = "Trolling";
+"style.fly" = "Fly";
+"style.feeder" = "Feeder";
+"style.trout_area" = "Trout Area";
+"style.carp" = "Carp Fishing";
+"style.jigging" = "Jigging";
+"style.surf_casting" = "Surf Casting";
+
+/* Lure Types */
+"lure.spoon" = "Spoon";
+"lure.spinner" = "Spinner";
+"lure.crankbait" = "Crankbait";
+"lure.soft_plastic" = "Soft Plastic";
+"lure.jerkbait" = "Jerkbait";
+"lure.popper" = "Popper";
+"lure.swimbait" = "Swimbait";
+"lure.jig" = "Jig";
+"lure.fly" = "Fly";
+
+/* Session */
+"session.start.title" = "Start Session";
+"session.start.button" = "Start Fishing";
+"session.species.title" = "Target Species";
+"session.species.subtitle" = "What are you fishing for?";
+"session.water.title" = "Water Type";
+"session.water.subtitle" = "Where are you fishing?";
+"session.style.title" = "Fishing Style";
+"session.style.subtitle" = "How will you fish?";
+"session.confirm.title" = "Ready to Start";
+"session.confirm.subtitle" = "Verify your session details";
+"session.location.label" = "Location (Optional)";
+"session.location.placeholder" = "Enter location name...";
+"session.end" = "End";
+"session.end.confirm.title" = "End Session?";
+"session.end.confirm.message" = "Are you sure you want to end this fishing session?";
+"session.end.confirm.yes" = "End Session";
+
+/* Live Session */
+"live.title" = "Active Session";
+"live.tab.recommendations" = "Recommendations";
+"live.tab.log" = "Activity Log";
+"live.tab.conditions" = "Conditions";
+"live.end_session" = "End Session";
+"live.report_bite" = "Report Bite";
+"live.log_catch" = "Log Catch";
+"live.duration" = "Duration";
+"live.catches" = "Catches";
+"live.no_bite_min" = "min";
+"live.action.bite" = "Bite";
+"live.action.catch" = "Catch";
+"live.action.no_activity" = "Nothing";
+"live.action.refresh" = "Refresh";
+"live.recs.empty.title" = "All Good!";
+"live.recs.empty.subtitle" = "No recommendations right now. Keep fishing!";
+
+/* Conditions */
+"conditions.pressure" = "Barometric Pressure";
+"conditions.weather" = "Weather Conditions";
+"conditions.add_weather" = "Add Weather Data";
+
+/* Actions */
+"action.cancel" = "Cancel";
+"action.done" = "Done";
+"action.save" = "Save";
+"action.back" = "Back";
+"action.next" = "Next";
+"action.close" = "Close";
+"action.update" = "Update";
+
+/* Settings */
+"settings.language.section" = "Language";
+"settings.alerts.section" = "Alerts";
+"settings.alerts.no_bite" = "No Bite Alerts";
+"settings.alerts.pressure" = "Pressure Change Alerts";
+"settings.alerts.threshold" = "Alert Threshold";
+"settings.alerts.threshold.detail" = "%d minutes";
+"settings.session.section" = "Session";
+"settings.session.location" = "Location Services";
+"settings.session.location_request" = "Request Location Access";
+"settings.sensors.section" = "Sensors";
+"settings.sensors.barometer" = "Barometer";
+"settings.sensors.current_pressure" = "Current Pressure";
+"settings.sensor.available" = "Available";
+"settings.sensor.unavailable" = "Unavailable";
+"settings.data.section" = "Data";
+"settings.data.storage" = "Storage";
+"settings.data.local" = "Local Only";
+"settings.data.offline" = "Offline Mode";
+"settings.data.fully_offline" = "Fully Offline";
+"settings.about.section" = "About";
+"settings.about.title" = "About BaitShift";
+"settings.perm.granted" = "Granted";
+"settings.perm.denied" = "Denied";
+"settings.perm.not_requested" = "Not Requested";
+
+/* About */
+"about.title" = "About";
+"about.tagline" = "Smart fishing companion with real-time recommendations";
+"about.feature1" = "Intelligent recommendation engine";
+"about.feature2" = "Real-time barometric pressure monitoring";
+"about.feature3" = "Works completely offline";
+"about.feature4" = "Lure scanner with AI recognition";
+"about.feature5" = "Detailed analytics and insights";
+"about.philosophy" = "BaitShift uses explainable rules and real sensor data to help you fish smarter. No internet required, your data stays on device.";
+
+/* Analytics */
+"analytics.total_catches" = "Total Catches";
+"analytics.total_sessions" = "Total Sessions";
+"analytics.this_month" = "This Month";
+"analytics.catch_rate" = "Catch Rate";
+"analytics.by_species" = "By Species";
+"analytics.pressure_success" = "Pressure Success";
+"analytics.pressure_success.subtitle" = "Catches during different pressure trends";
+"analytics.top_lures" = "Top Lures";
+"analytics.by_time" = "By Time of Day";
+"analytics.by_season" = "By Season";
+
+/* Scanner */
+"scanner.placeholder" = "Take or select a photo of your lure";
+"scanner.camera" = "Camera";
+"scanner.gallery" = "Gallery";
+"scanner.analyzing" = "Analyzing image...";
+"scanner.result.title" = "Analysis Result";
+"scanner.lure_type" = "Lure Type";
+"scanner.size" = "Size";
+"scanner.flashiness" = "Flashiness";
+"scanner.presentation" = "Presentation";
+"scanner.colors" = "Colors";
+"scanner.recommendations" = "Recommendations";
+"scanner.instructions.title" = "Scan Your Lure";
+"scanner.instructions.subtitle" = "Get AI-powered recommendations based on your lure characteristics";
+"scanner.step1" = "Take a clear photo of your lure against a plain background";
+"scanner.step2" = "The AI will analyze color, size, and type";
+"scanner.step3" = "Get personalized recommendations for current conditions";
+
+/* Journal */
+"journal.search" = "Search sessions...";
+"journal.empty.title" = "No Sessions Yet";
+"journal.empty.subtitle" = "Start a fishing session to begin tracking your catches";
+"journal.filter.title" = "Filter Sessions";
+"journal.filter.species" = "Filter by Species";
+"journal.filter.all" = "All Species";
+"journal.bites" = "bites";
+"journal.catches" = "catches";
+"journal.water_type" = "water";
+"journal.catches_list" = "Catches";
+
+/* Catch Logging */
+"catch.log.title" = "Log Catch";
+"catch.log.save" = "Save";
+"catch.species" = "Species";
+"catch.lure_used" = "Lure Used";
+"catch.lure_placeholder" = "e.g., Mepps #3";
+"catch.lure_color" = "Lure Color";
+"catch.color_placeholder" = "e.g., Silver, Red";
+"catch.weight_kg" = "Weight (kg)";
+"catch.length_cm" = "Length (cm)";
+"catch.notes" = "Notes";
+"catch.notes_placeholder" = "Add any details about this catch...";
+"catch.share_public" = "Share to Community";
+
+/* Weather Input */
+"weather.title" = "Weather Conditions";
+"weather.cloudiness" = "Cloudiness";
+"weather.wind" = "Wind";
+"weather.water_clarity" = "Water Clarity";
+"weather.water_temp" = "Water Temperature";
+"weather.recent_rain" = "Recent Rain";
+"weather.water_level" = "Water Level";
+
+/* Activity Level */
+"activity.very_high" = "Very High";
+"activity.high" = "High";
+"activity.moderate" = "Moderate";
+"activity.low" = "Low";
+"activity.very_low" = "Very Low";
+
+/* Catch Location */
+"catch.location" = "Catch location";
+"catch.location.acquiring" = "Getting GPS location…";
+
+/* AI Assistant */
+"ai.title" = "AI Assistant";
+"ai.empty.title" = "Your fishing copilot";
+"ai.empty.subtitle" = "Ask anything about the current conditions. Answers are grounded in pressure, weather, season and the engine's recommendations — all on-device, offline.";
+"ai.suggestions" = "Suggested questions";
+"ai.input.placeholder" = "Ask anything about fishing…";
+"ai.unavailable.device_not_eligible" = "On-device AI isn't supported on this device.";
+"ai.unavailable.ai_not_enabled" = "Turn on Apple Intelligence in Settings to use the AI assistant.";
+"ai.unavailable.model_not_ready" = "The AI model is getting ready. Try again in a few minutes.";
+"ai.unavailable.unavailable" = "The AI assistant isn't available right now.";
+"ai.unavailable.unsupported" = "The AI assistant isn't supported on this system.";
+
+/* Settings – AI */
+"settings.ai.section" = "AI ASSISTANT";
+"settings.ai.model" = "On-device model";
+"settings.ai.available" = "Available";
+"settings.ai.checking" = "Checking…";
+"settings.ai.privacy" = "Privacy";
+"settings.ai.on_device" = "100% on-device";
+
+/* Scanner – AI verdict */
+"scanner.ai.title" = "AI verdict";
+"scanner.ai.thinking" = "Assessing the lure for current conditions…";
+"scanner.ai.ask_more" = "Ask AI about this lure";
+"scanner.ai.unavailable" = "The AI verdict needs Apple Intelligence enabled.";
+
+/* Pressure alert messages (also used for notifications) */
+"alert.pressure.rapid_drop" = "Pressure dropping fast — short window of intense feeding. Fish aggressively now!";
+"alert.pressure.drop" = "Pressure falling — fish more active. Good time to fish.";
+"alert.pressure.rise" = "Pressure rising — fish slowing down. Try slower, natural presentations.";
+"alert.pressure.rapid_rise" = "Pressure rising fast — fish inactive and going deep. Be patient.";
+
+/* Notifications */
+"settings.alerts.notifications" = "Notifications";
+"settings.alerts.notif.on" = "Enabled";
+"settings.alerts.notif.denied" = "Blocked — tap for Settings";
+"settings.alerts.notif.enable" = "Tap to enable";
+
+/* Spots & Maps */
+"nav.spots" = "My Spots";
+"maps.open" = "Open in maps";
+"spots.save_current" = "Save current spot";
+"spots.no_location" = "Location unavailable";
+"spots.empty.title" = "No saved spots";
+"spots.empty.subtitle" = "Save where you are now so you can come back easily — then open it in Apple Maps, Google Maps or Waze.";
+"spots.save.title" = "Save Spot";
+"spots.name" = "Spot name";
+"spots.name.placeholder" = "e.g. Forest pond, River bend";
+"spots.water_type" = "Water type";

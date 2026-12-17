@@ -1,0 +1,311 @@
+/* Navigation */
+"nav.home" = "Acasă";
+"nav.settings" = "Setări";
+"nav.analytics" = "Analiză";
+"nav.scanner" = "Scanner";
+"nav.journal" = "Jurnal";
+
+/* Tabs */
+"tab.home" = "Acasă";
+"tab.journal" = "Jurnal";
+"tab.scanner" = "Scanner";
+"tab.analytics" = "Analiză";
+"tab.settings" = "Setări";
+
+/* Home */
+"home.greeting" = "Bine ai venit";
+"home.conditions" = "Condiții Curente";
+"home.start_session" = "Începe Sesiune de Pescuit";
+"home.recent_sessions" = "Sesiuni Recente";
+"home.top_lures" = "Momeli Populare";
+"home.catches" = "capturi";
+
+/* Time */
+"time.dawn" = "Zori";
+"time.morning" = "Dimineață";
+"time.midday" = "Amiază";
+"time.day" = "Zi";
+"time.afternoon" = "După-amiază";
+"time.evening" = "Seară";
+"time.night" = "Noapte";
+"time.dusk" = "Amurg";
+
+/* Season */
+"season.spring" = "Primăvară";
+"season.summer" = "Vară";
+"season.autumn" = "Toamnă";
+"season.winter" = "Iarnă";
+
+/* Pressure */
+"pressure.trend.rising" = "Crește";
+"pressure.trend.stable" = "Stabil";
+"pressure.trend.falling" = "Scade";
+"pressure.trend.rapid_drop" = "Scădere Rapidă";
+"pressure.trend.drop" = "Scade";
+"pressure.trend.rise" = "Crește";
+"pressure.trend.rapid_rise" = "Creștere Rapidă";
+"pressure.trend.unknown" = "Necunoscut";
+
+/* Species */
+"species.pike" = "Știucă";
+"species.perch" = "Biban";
+"species.zander" = "Șalău";
+"species.catfish" = "Somn";
+"species.carp" = "Crap";
+"species.trout" = "Păstrăv";
+"species.bass" = "Biban american";
+"species.bream" = "Plătică";
+"species.chub" = "Clean";
+"species.asp" = "Avat";
+"species.barbel" = "Mreană";
+"species.other" = "Altele";
+
+/* Water Type */
+"water.lake" = "Lac";
+"water.river" = "Râu";
+"water.pond" = "Iaz";
+"water.reservoir" = "Baraj";
+"water.stream" = "Pârâu";
+"water.canal" = "Canal";
+"water.delta" = "Deltă";
+
+/* Water Clarity */
+"water.clarity.clear" = "Clar";
+"water.clarity.murky" = "Tulbure";
+"water.clarity.turbid" = "Foarte Tulbure";
+"water.clarity.colored" = "Colorat";
+
+/* Fishing Style */
+"style.spinning" = "Spinning";
+"style.float" = "Plută";
+"style.bottom" = "Fund";
+"style.trolling" = "Trolling";
+"style.fly" = "Muscă";
+"style.feeder" = "Feeder";
+"style.trout_area" = "Pastravărie";
+"style.carp" = "Crap";
+"style.jigging" = "Jigging";
+"style.surf_casting" = "Surf Casting";
+
+/* Lure Types */
+"lure.spoon" = "Linguriță";
+"lure.spinner" = "Rotativă";
+"lure.crankbait" = "Crankbait";
+"lure.soft_plastic" = "Shad";
+"lure.jerkbait" = "Jerkbait";
+"lure.popper" = "Popper";
+"lure.swimbait" = "Swimbait";
+"lure.jig" = "Jig";
+"lure.fly" = "Muscă";
+
+/* Session */
+"session.start.title" = "Începe Sesiune";
+"session.start.button" = "Începe Pescuitul";
+"session.species.title" = "Specie Țintă";
+"session.species.subtitle" = "Ce pescuiești?";
+"session.water.title" = "Tip Apă";
+"session.water.subtitle" = "Unde pescuiești?";
+"session.style.title" = "Stil Pescuit";
+"session.style.subtitle" = "Cum vei pescui?";
+"session.confirm.title" = "Gata de Start";
+"session.confirm.subtitle" = "Verifică detaliile sesiunii";
+"session.location.label" = "Locație (Opțional)";
+"session.location.placeholder" = "Introdu numele locației...";
+"session.end" = "Termină";
+"session.end.confirm.title" = "Termini Sesiunea?";
+"session.end.confirm.message" = "Ești sigur că vrei să termini această sesiune de pescuit?";
+"session.end.confirm.yes" = "Termină Sesiunea";
+
+/* Live Session */
+"live.title" = "Sesiune Activă";
+"live.tab.recommendations" = "Recomandări";
+"live.tab.log" = "Jurnal Activitate";
+"live.tab.conditions" = "Condiții";
+"live.end_session" = "Termină Sesiune";
+"live.report_bite" = "Raportează Mușcătură";
+"live.log_catch" = "Înregistrează Captură";
+"live.duration" = "Durată";
+"live.catches" = "Capturi";
+"live.no_bite_min" = "min";
+"live.action.bite" = "Mușcătură";
+"live.action.catch" = "Captură";
+"live.action.no_activity" = "Nimic";
+"live.action.refresh" = "Actualizează";
+"live.recs.empty.title" = "Totul E Bine!";
+"live.recs.empty.subtitle" = "Nu sunt recomandări acum. Continuă pescuitul!";
+
+/* Conditions */
+"conditions.pressure" = "Presiune Barometrică";
+"conditions.weather" = "Condiții Meteorologice";
+"conditions.add_weather" = "Adaugă Date Meteo";
+
+/* Actions */
+"action.cancel" = "Anulează";
+"action.done" = "Gata";
+"action.save" = "Salvează";
+"action.back" = "Înapoi";
+"action.next" = "Înainte";
+"action.close" = "Închide";
+"action.update" = "Actualizează";
+
+/* Settings */
+"settings.language.section" = "Limbă";
+"settings.alerts.section" = "Alerte";
+"settings.alerts.no_bite" = "Alerte Lipsă Mușcătură";
+"settings.alerts.pressure" = "Alerte Schimbare Presiune";
+"settings.alerts.threshold" = "Prag Alertă";
+"settings.alerts.threshold.detail" = "%d minute";
+"settings.session.section" = "Sesiune";
+"settings.session.location" = "Servicii Locație";
+"settings.session.location_request" = "Solicită Acces Locație";
+"settings.sensors.section" = "Senzori";
+"settings.sensors.barometer" = "Barometru";
+"settings.sensors.current_pressure" = "Presiune Curentă";
+"settings.sensor.available" = "Disponibil";
+"settings.sensor.unavailable" = "Indisponibil";
+"settings.data.section" = "Date";
+"settings.data.storage" = "Stocare";
+"settings.data.local" = "Doar Local";
+"settings.data.offline" = "Mod Offline";
+"settings.data.fully_offline" = "Complet Offline";
+"settings.about.section" = "Despre";
+"settings.about.title" = "Despre BaitShift";
+"settings.perm.granted" = "Acordat";
+"settings.perm.denied" = "Refuzat";
+"settings.perm.not_requested" = "Nesolicitată";
+
+/* About */
+"about.title" = "Despre";
+"about.tagline" = "Companion inteligent de pescuit cu recomandări în timp real";
+"about.feature1" = "Motor de recomandări inteligent";
+"about.feature2" = "Monitorizare presiune barometrică în timp real";
+"about.feature3" = "Funcționează complet offline";
+"about.feature4" = "Scanner momeli cu recunoaștere AI";
+"about.feature5" = "Analiză detaliată și perspective";
+"about.philosophy" = "BaitShift folosește reguli explicabile și date reale de la senzori pentru a te ajuta să pescuiești mai inteligent. Nu necesită internet, datele tale rămân pe dispozitiv.";
+
+/* Analytics */
+"analytics.total_catches" = "Total Capturi";
+"analytics.total_sessions" = "Total Sesiuni";
+"analytics.this_month" = "Luna Aceasta";
+"analytics.catch_rate" = "Rată Capturi";
+"analytics.by_species" = "Pe Specie";
+"analytics.pressure_success" = "Succes Presiune";
+"analytics.pressure_success.subtitle" = "Capturi în diferite tendințe de presiune";
+"analytics.top_lures" = "Momeli Populare";
+"analytics.by_time" = "Pe Momentul Zilei";
+"analytics.by_season" = "Pe Sezon";
+
+/* Scanner */
+"scanner.placeholder" = "Fă sau selectează o fotografie a momeii tale";
+"scanner.camera" = "Cameră";
+"scanner.gallery" = "Galerie";
+"scanner.analyzing" = "Analizez imaginea...";
+"scanner.result.title" = "Rezultat Analiză";
+"scanner.lure_type" = "Tip Momeală";
+"scanner.size" = "Dimensiune";
+"scanner.flashiness" = "Strălucire";
+"scanner.presentation" = "Prezentare";
+"scanner.colors" = "Culori";
+"scanner.recommendations" = "Recomandări";
+"scanner.instructions.title" = "Scanează Momeala";
+"scanner.instructions.subtitle" = "Primește recomandări AI bazate pe caracteristicile momeii tale";
+"scanner.step1" = "Fă o fotografie clară a momeii pe un fundal simplu";
+"scanner.step2" = "AI-ul va analiza culoarea, dimensiunea și tipul";
+"scanner.step3" = "Primește recomandări personalizate pentru condițiile actuale";
+
+/* Journal */
+"journal.search" = "Caută sesiuni...";
+"journal.empty.title" = "Nicio Sesiune Încă";
+"journal.empty.subtitle" = "Începe o sesiune de pescuit pentru a urmări capturile tale";
+"journal.filter.title" = "Filtrează Sesiuni";
+"journal.filter.species" = "Filtrează după Specie";
+"journal.filter.all" = "Toate Speciile";
+"journal.bites" = "mușcături";
+"journal.catches" = "capturi";
+"journal.water_type" = "apă";
+"journal.catches_list" = "Capturi";
+
+/* Catch Logging */
+"catch.log.title" = "Înregistrează Captură";
+"catch.log.save" = "Salvează";
+"catch.species" = "Specie";
+"catch.lure_used" = "Momeală Folosită";
+"catch.lure_placeholder" = "ex: Mepps #3";
+"catch.lure_color" = "Culoare Momeală";
+"catch.color_placeholder" = "ex: Argintiu, Roșu";
+"catch.weight_kg" = "Greutate (kg)";
+"catch.length_cm" = "Lungime (cm)";
+"catch.notes" = "Notițe";
+"catch.notes_placeholder" = "Adaugă detalii despre această captură...";
+"catch.share_public" = "Distribuie în Comunitate";
+
+/* Weather Input */
+"weather.title" = "Condiții Meteorologice";
+"weather.cloudiness" = "Înorare";
+"weather.wind" = "Vânt";
+"weather.water_clarity" = "Claritatea Apei";
+"weather.water_temp" = "Temperatura Apei";
+"weather.recent_rain" = "Ploaie Recentă";
+"weather.water_level" = "Nivel Apă";
+
+/* Activity Level */
+"activity.very_high" = "Foarte Ridicată";
+"activity.high" = "Ridicată";
+"activity.moderate" = "Moderată";
+"activity.low" = "Scăzută";
+"activity.very_low" = "Foarte Scăzută";
+
+/* Catch Location */
+"catch.location" = "Locația capturii";
+"catch.location.acquiring" = "Se obține locația GPS…";
+
+/* AI Assistant */
+"ai.title" = "Asistent AI";
+"ai.empty.title" = "Copilotul tău de pescuit";
+"ai.empty.subtitle" = "Întreabă orice despre condițiile de acum. Răspunsurile se bazează pe presiune, vreme, sezon și recomandările motorului — totul pe dispozitiv, offline.";
+"ai.suggestions" = "Întrebări sugerate";
+"ai.input.placeholder" = "Întreabă orice despre pescuit…";
+"ai.unavailable.device_not_eligible" = "AI-ul on-device nu e suportat pe acest dispozitiv.";
+"ai.unavailable.ai_not_enabled" = "Activează Apple Intelligence din Setări pentru asistentul AI.";
+"ai.unavailable.model_not_ready" = "Modelul AI se pregătește. Încearcă din nou în câteva minute.";
+"ai.unavailable.unavailable" = "Asistentul AI nu e disponibil momentan.";
+"ai.unavailable.unsupported" = "Asistentul AI nu e suportat pe acest sistem.";
+
+/* Settings – AI */
+"settings.ai.section" = "ASISTENT AI";
+"settings.ai.model" = "Model on-device";
+"settings.ai.available" = "Disponibil";
+"settings.ai.checking" = "Se verifică…";
+"settings.ai.privacy" = "Confidențialitate";
+"settings.ai.on_device" = "100% pe dispozitiv";
+
+/* Scanner – AI verdict */
+"scanner.ai.title" = "Verdict AI";
+"scanner.ai.thinking" = "Analizez năluca pentru condițiile de acum…";
+"scanner.ai.ask_more" = "Întreabă AI despre această nălucă";
+"scanner.ai.unavailable" = "Verdictul AI necesită Apple Intelligence activat.";
+
+/* Pressure alert messages (also used for notifications) */
+"alert.pressure.rapid_drop" = "Presiune în scădere rapidă — fereastră scurtă de activitate intensă. Pescuiește agresiv acum!";
+"alert.pressure.drop" = "Presiune în scădere — pești mai activi. Moment bun de pescuit.";
+"alert.pressure.rise" = "Presiune în creștere — peștii încetinesc. Prezentări mai lente și naturale.";
+"alert.pressure.rapid_rise" = "Presiune în creștere rapidă — pești inactivi, coboară în adânc. Răbdare.";
+
+/* Notifications */
+"settings.alerts.notifications" = "Notificări";
+"settings.alerts.notif.on" = "Activate";
+"settings.alerts.notif.denied" = "Blocate — atinge pentru Setări";
+"settings.alerts.notif.enable" = "Atinge pentru a activa";
+
+/* Spots & Maps */
+"nav.spots" = "Locurile mele";
+"maps.open" = "Deschide în hărți";
+"spots.save_current" = "Salvează locul curent";
+"spots.no_location" = "Locație indisponibilă";
+"spots.empty.title" = "Niciun loc salvat";
+"spots.empty.subtitle" = "Salvează locul unde ești acum ca să te întorci ușor — apoi îl deschizi în Apple Maps, Google Maps sau Waze.";
+"spots.save.title" = "Salvează Locul";
+"spots.name" = "Nume loc";
+"spots.name.placeholder" = "ex: Balta din pădure, Cotul râului";
+"spots.water_type" = "Tip de apă";

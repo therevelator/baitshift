@@ -1,0 +1,749 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		55408B362FAFC53C00537E39 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 55408B312FAFC53C00537E39 /* Localizable.strings */; };
+		55408B372FAFC53C00537E39 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 55408B342FAFC53C00537E39 /* Localizable.strings */; };
+		8186F33AEC11CCC381A055E9 /* Pods_BaitShift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 05A40E39C35BADE649FD4F93 /* Pods_BaitShift.framework */; };
+		AA000000000000000000BB01 /* BaitShiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA01 /* BaitShiftApp.swift */; };
+		AA000000000000000000BB02 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA02 /* ContentView.swift */; };
+		AA000000000000000000BB03 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA03 /* DomainModels.swift */; };
+		AA000000000000000000BB04 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA04 /* Enums.swift */; };
+		AA000000000000000000BB05 /* PressureMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA05 /* PressureMonitor.swift */; };
+		AA000000000000000000BB06 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA06 /* LocationManager.swift */; };
+		AA000000000000000000BB07 /* PressureTrendAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA07 /* PressureTrendAnalyzer.swift */; };
+		AA000000000000000000BB08 /* KnowledgeBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA08 /* KnowledgeBase.swift */; };
+		AA000000000000000000BB09 /* RecommendationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA09 /* RecommendationEngine.swift */; };
+		AA000000000000000000BB0A /* SessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA0A /* SessionService.swift */; };
+		AA000000000000000000BB0B /* CoreDataEntities.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA0B /* CoreDataEntities.swift */; };
+		AA000000000000000000BB0C /* CoreDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA0C /* CoreDataModel.swift */; };
+		AA000000000000000000BB0D /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA0D /* PersistenceController.swift */; };
+		AA000000000000000000BB0E /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA0E /* AppTheme.swift */; };
+		AA000000000000000000BB0F /* PressureChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA0F /* PressureChartView.swift */; };
+		AA000000000000000000BB10 /* RecommendationCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA10 /* RecommendationCardView.swift */; };
+		AA000000000000000000BB11 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA11 /* Extensions.swift */; };
+		AA000000000000000000BB12 /* StartSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA12 /* StartSessionView.swift */; };
+		AA000000000000000000BB13 /* LiveSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA13 /* LiveSessionView.swift */; };
+		AA000000000000000000BB14 /* LiveSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA14 /* LiveSessionViewModel.swift */; };
+		AA000000000000000000BB15 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA15 /* AnalyticsView.swift */; };
+		AA000000000000000000BB16 /* LureScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA16 /* LureScannerView.swift */; };
+		AA000000000000000000BB17 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA17 /* SettingsView.swift */; };
+		AA000000000000000000BB18 /* CommunityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA18 /* CommunityView.swift */; };
+		AA000000000000000000BB19 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA19 /* HomeView.swift */; };
+		AA000000000000000000BB1A /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA1A /* HomeViewModel.swift */; };
+		AA000000000000000000BB1B /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA1B /* JournalView.swift */; };
+		AA000000000000000000BB1C /* AIAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA1C /* AIAssistant.swift */; };
+		AA000000000000000000BB1D /* AIAssistantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA1D /* AIAssistantView.swift */; };
+		AA000000000000000000BB1E /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA1E /* NotificationService.swift */; };
+		AA000000000000000000BB1F /* SpotsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA1F /* SpotsView.swift */; };
+		AA000000000000000000BB20 /* LocalAIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA20 /* LocalAIManager.swift */; };
+		AA000000000000000000BB21 /* gemma-3n-E4B-it-int4.task in Resources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000AA21 /* gemma-3n-E4B-it-int4.task */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05A40E39C35BADE649FD4F93 /* Pods_BaitShift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BaitShift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		55408B1B2FAE703700537E39 /* BaitShift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BaitShift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		55408B2B2FAFC36700537E39 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/en.lprojLocalizable.strings; sourceTree = "<group>"; };
+		55408B2F2FAFC3F300537E39 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		55408B302FAFC53C00537E39 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = Localizable.strings; sourceTree = "<group>"; };
+		55408B332FAFC53C00537E39 /* ro */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ro; path = Localizable.strings; sourceTree = "<group>"; };
+		7A9008B05CA48771FE884BCD /* Pods-BaitShift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BaitShift.release.xcconfig"; path = "Target Support Files/Pods-BaitShift/Pods-BaitShift.release.xcconfig"; sourceTree = "<group>"; };
+		AA000000000000000000AA01 /* BaitShiftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaitShiftApp.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA02 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA03 /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA04 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA05 /* PressureMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressureMonitor.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA06 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA07 /* PressureTrendAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressureTrendAnalyzer.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA08 /* KnowledgeBase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBase.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA09 /* RecommendationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationEngine.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA0A /* SessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionService.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA0B /* CoreDataEntities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataEntities.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA0C /* CoreDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataModel.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA0D /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA0E /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA0F /* PressureChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressureChartView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA10 /* RecommendationCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationCardView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA11 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA12 /* StartSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartSessionView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA13 /* LiveSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSessionView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA14 /* LiveSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSessionViewModel.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA15 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA16 /* LureScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LureScannerView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA17 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA18 /* CommunityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA19 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA1A /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA1B /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA1C /* AIAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAssistant.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA1D /* AIAssistantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAssistantView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA1E /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA1F /* SpotsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotsView.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA20 /* LocalAIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAIManager.swift; sourceTree = "<group>"; };
+		AA000000000000000000AA21 /* gemma-3n-E4B-it-int4.task */ = {isa = PBXFileReference; lastKnownFileType = file; path = "gemma-3n-E4B-it-int4.task"; sourceTree = "<group>"; };
+		FA995051B99C7DB9EDC881E9 /* Pods-BaitShift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BaitShift.debug.xcconfig"; path = "Target Support Files/Pods-BaitShift/Pods-BaitShift.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		55408B182FAE703700537E39 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8186F33AEC11CCC381A055E9 /* Pods_BaitShift.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		23025AC513AC79DC6350AFF3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				05A40E39C35BADE649FD4F93 /* Pods_BaitShift.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		55408B122FAE703700537E39 = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000CC01 /* BaitShift */,
+				55408B1C2FAE703700537E39 /* Products */,
+				55408B2C2FAFC36700537E39 /* en.lprojLocalizable.strings */,
+				55408B2F2FAFC3F300537E39 /* AppSettings.swift */,
+				EBE81580CAE42D8E65998AD3 /* Pods */,
+				23025AC513AC79DC6350AFF3 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		55408B1C2FAE703700537E39 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				55408B1B2FAE703700537E39 /* BaitShift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		55408B322FAFC53C00537E39 /* en.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				55408B312FAFC53C00537E39 /* Localizable.strings */,
+			);
+			path = en.lproj;
+			sourceTree = "<group>";
+		};
+		55408B352FAFC53C00537E39 /* ro.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				55408B342FAFC53C00537E39 /* Localizable.strings */,
+			);
+			path = ro.lproj;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC01 /* BaitShift */ = {
+			isa = PBXGroup;
+			children = (
+				55408B322FAFC53C00537E39 /* en.lproj */,
+				55408B352FAFC53C00537E39 /* ro.lproj */,
+				AA000000000000000000AA01 /* BaitShiftApp.swift */,
+				AA000000000000000000AA02 /* ContentView.swift */,
+				AA000000000000000000AA21 /* gemma-3n-E4B-it-int4.task */,
+				AA000000000000000000CC02 /* Core */,
+				AA000000000000000000CC08 /* Features */,
+				AA000000000000000000CC10 /* Shared */,
+			);
+			name = BaitShift;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC02 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000CC03 /* Models */,
+				AA000000000000000000CC04 /* Sensors */,
+				AA000000000000000000CC05 /* Engine */,
+				AA000000000000000000CC06 /* Services */,
+				AA000000000000000000CC07 /* Data */,
+				AA000000000000000000CC14 /* AI */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC03 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA03 /* DomainModels.swift */,
+				AA000000000000000000AA04 /* Enums.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC04 /* Sensors */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA05 /* PressureMonitor.swift */,
+				AA000000000000000000AA06 /* LocationManager.swift */,
+			);
+			path = Sensors;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC05 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA07 /* PressureTrendAnalyzer.swift */,
+				AA000000000000000000AA08 /* KnowledgeBase.swift */,
+				AA000000000000000000AA09 /* RecommendationEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC06 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA0A /* SessionService.swift */,
+				AA000000000000000000AA1E /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC07 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA0B /* CoreDataEntities.swift */,
+				AA000000000000000000AA0C /* CoreDataModel.swift */,
+				AA000000000000000000AA0D /* PersistenceController.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC08 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000CC09 /* Session */,
+				AA000000000000000000CC0A /* Analytics */,
+				AA000000000000000000CC0B /* LureScanner */,
+				AA000000000000000000CC0C /* Settings */,
+				AA000000000000000000CC0D /* Community */,
+				AA000000000000000000CC0E /* Home */,
+				AA000000000000000000CC0F /* Journal */,
+				AA000000000000000000CC15 /* Assistant */,
+				AA000000000000000000CC16 /* Spots */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC09 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA12 /* StartSessionView.swift */,
+				AA000000000000000000AA13 /* LiveSessionView.swift */,
+				AA000000000000000000AA14 /* LiveSessionViewModel.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC0A /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA15 /* AnalyticsView.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC0B /* LureScanner */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA16 /* LureScannerView.swift */,
+			);
+			path = LureScanner;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC0C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA17 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC0D /* Community */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA18 /* CommunityView.swift */,
+			);
+			path = Community;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC0E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA19 /* HomeView.swift */,
+				AA000000000000000000AA1A /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC0F /* Journal */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA1B /* JournalView.swift */,
+			);
+			path = Journal;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC10 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000CC11 /* Theme */,
+				AA000000000000000000CC12 /* Components */,
+				AA000000000000000000CC13 /* Extensions */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC11 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA0E /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC12 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA0F /* PressureChartView.swift */,
+				AA000000000000000000AA10 /* RecommendationCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC13 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA11 /* Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC14 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA1C /* AIAssistant.swift */,
+				AA000000000000000000AA20 /* LocalAIManager.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC15 /* Assistant */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA1D /* AIAssistantView.swift */,
+			);
+			path = Assistant;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000CC16 /* Spots */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000AA1F /* SpotsView.swift */,
+			);
+			path = Spots;
+			sourceTree = "<group>";
+		};
+		EBE81580CAE42D8E65998AD3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FA995051B99C7DB9EDC881E9 /* Pods-BaitShift.debug.xcconfig */,
+				7A9008B05CA48771FE884BCD /* Pods-BaitShift.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		55408B1A2FAE703700537E39 /* BaitShift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 55408B262FAE703800537E39 /* Build configuration list for PBXNativeTarget "BaitShift" */;
+			buildPhases = (
+				16882B3AD4EA97C8E94493BF /* [CP] Check Pods Manifest.lock */,
+				55408B172FAE703700537E39 /* Sources */,
+				55408B182FAE703700537E39 /* Frameworks */,
+				55408B192FAE703700537E39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BaitShift;
+			productName = BaitShift;
+			productReference = 55408B1B2FAE703700537E39 /* BaitShift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		55408B132FAE703700537E39 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					55408B1A2FAE703700537E39 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 55408B162FAE703700537E39 /* Build configuration list for PBXProject "BaitShift" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ar,
+				ro,
+			);
+			mainGroup = 55408B122FAE703700537E39;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 55408B1C2FAE703700537E39 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				55408B1A2FAE703700537E39 /* BaitShift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55408B192FAE703700537E39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55408B362FAFC53C00537E39 /* Localizable.strings in Resources */,
+				55408B372FAFC53C00537E39 /* Localizable.strings in Resources */,
+				AA000000000000000000BB21 /* gemma-3n-E4B-it-int4.task in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		16882B3AD4EA97C8E94493BF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BaitShift-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		55408B172FAE703700537E39 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000000000000000BB01 /* BaitShiftApp.swift in Sources */,
+				AA000000000000000000BB02 /* ContentView.swift in Sources */,
+				AA000000000000000000BB03 /* DomainModels.swift in Sources */,
+				AA000000000000000000BB04 /* Enums.swift in Sources */,
+				AA000000000000000000BB05 /* PressureMonitor.swift in Sources */,
+				AA000000000000000000BB06 /* LocationManager.swift in Sources */,
+				AA000000000000000000BB07 /* PressureTrendAnalyzer.swift in Sources */,
+				AA000000000000000000BB08 /* KnowledgeBase.swift in Sources */,
+				AA000000000000000000BB09 /* RecommendationEngine.swift in Sources */,
+				AA000000000000000000BB0A /* SessionService.swift in Sources */,
+				AA000000000000000000BB0B /* CoreDataEntities.swift in Sources */,
+				AA000000000000000000BB0C /* CoreDataModel.swift in Sources */,
+				AA000000000000000000BB0D /* PersistenceController.swift in Sources */,
+				AA000000000000000000BB0E /* AppTheme.swift in Sources */,
+				AA000000000000000000BB0F /* PressureChartView.swift in Sources */,
+				AA000000000000000000BB10 /* RecommendationCardView.swift in Sources */,
+				AA000000000000000000BB11 /* Extensions.swift in Sources */,
+				AA000000000000000000BB12 /* StartSessionView.swift in Sources */,
+				AA000000000000000000BB13 /* LiveSessionView.swift in Sources */,
+				AA000000000000000000BB14 /* LiveSessionViewModel.swift in Sources */,
+				AA000000000000000000BB15 /* AnalyticsView.swift in Sources */,
+				AA000000000000000000BB16 /* LureScannerView.swift in Sources */,
+				AA000000000000000000BB17 /* SettingsView.swift in Sources */,
+				AA000000000000000000BB18 /* CommunityView.swift in Sources */,
+				AA000000000000000000BB19 /* HomeView.swift in Sources */,
+				AA000000000000000000BB1A /* HomeViewModel.swift in Sources */,
+				AA000000000000000000BB1B /* JournalView.swift in Sources */,
+				AA000000000000000000BB1C /* AIAssistant.swift in Sources */,
+				AA000000000000000000BB1D /* AIAssistantView.swift in Sources */,
+				AA000000000000000000BB1E /* NotificationService.swift in Sources */,
+				AA000000000000000000BB1F /* SpotsView.swift in Sources */,
+				AA000000000000000000BB20 /* LocalAIManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		55408B2C2FAFC36700537E39 /* en.lprojLocalizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				55408B2B2FAFC36700537E39 /* en */,
+			);
+			name = en.lprojLocalizable.strings;
+			sourceTree = "<group>";
+		};
+		55408B312FAFC53C00537E39 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				55408B302FAFC53C00537E39 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		55408B342FAFC53C00537E39 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				55408B332FAFC53C00537E39 /* ro */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		55408B242FAE703800537E39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = NXQQDV8PQP;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		55408B252FAE703800537E39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = NXQQDV8PQP;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		55408B272FAE703800537E39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FA995051B99C7DB9EDC881E9 /* Pods-BaitShift.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NXQQDV8PQP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "BaitShift needs camera access to scan and identify fishing lures.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "BaitShift needs your location to record where you're fishing and provide location-based recommendations.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "BaitShift uses the barometer to monitor atmospheric pressure changes that affect fish behavior.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.irongate.BaitShift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		55408B282FAE703800537E39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A9008B05CA48771FE884BCD /* Pods-BaitShift.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NXQQDV8PQP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "BaitShift needs camera access to scan and identify fishing lures.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "BaitShift needs your location to record where you're fishing and provide location-based recommendations.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "BaitShift uses the barometer to monitor atmospheric pressure changes that affect fish behavior.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.irongate.BaitShift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		55408B162FAE703700537E39 /* Build configuration list for PBXProject "BaitShift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55408B242FAE703800537E39 /* Debug */,
+				55408B252FAE703800537E39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		55408B262FAE703800537E39 /* Build configuration list for PBXNativeTarget "BaitShift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55408B272FAE703800537E39 /* Debug */,
+				55408B282FAE703800537E39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 55408B132FAE703700537E39 /* Project object */;
+}

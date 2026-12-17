@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods (restore with `pod install`)
+Pods/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets / signing
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.cer
+GoogleService-Info.plist
+Secrets.xcconfig
+
+# Large on-device model weights
+*.task
+*.bin
+*.tflite

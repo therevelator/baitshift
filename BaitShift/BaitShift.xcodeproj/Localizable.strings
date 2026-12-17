@@ -1,0 +1,126 @@
+/* Navigation */
+"nav.home" = "Home";
+"nav.settings" = "Settings";
+
+/* Tabs */
+"tab.home" = "Home";
+"tab.journal" = "Journal";
+"tab.scanner" = "Scanner";
+"tab.analytics" = "Analytics";
+"tab.settings" = "Settings";
+
+/* Home */
+"home.greeting" = "Welcome";
+"home.conditions" = "Current Conditions";
+"home.start_session" = "Start Fishing Session";
+"home.recent_sessions" = "Recent Sessions";
+"home.top_lures" = "Top Lures";
+"home.catches" = "Catches";
+
+/* Time */
+"time.dawn" = "Dawn";
+"time.morning" = "Morning";
+"time.day" = "Day";
+"time.evening" = "Evening";
+"time.night" = "Night";
+"time.dusk" = "Dusk";
+
+/* Season */
+"season.spring" = "Spring";
+"season.summer" = "Summer";
+"season.autumn" = "Autumn";
+"season.winter" = "Winter";
+
+/* Pressure */
+"pressure.trend.rising" = "Rising";
+"pressure.trend.stable" = "Stable";
+"pressure.trend.falling" = "Falling";
+
+/* Species */
+"species.pike" = "Pike";
+"species.perch" = "Perch";
+"species.zander" = "Zander";
+"species.catfish" = "Catfish";
+"species.carp" = "Carp";
+"species.trout" = "Trout";
+"species.bass" = "Bass";
+
+/* Water Type */
+"water.lake" = "Lake";
+"water.river" = "River";
+"water.pond" = "Pond";
+"water.reservoir" = "Reservoir";
+"water.stream" = "Stream";
+
+/* Fishing Style */
+"style.spinning" = "Spinning";
+"style.float" = "Float Fishing";
+"style.bottom" = "Bottom Fishing";
+"style.trolling" = "Trolling";
+"style.fly" = "Fly Fishing";
+
+/* Session */
+"session.start.title" = "Start Session";
+"session.start.button" = "Start Fishing";
+"session.species.title" = "Target Species";
+"session.species.subtitle" = "What are you fishing for?";
+"session.water.title" = "Water Type";
+"session.water.subtitle" = "Where are you fishing?";
+"session.style.title" = "Fishing Style";
+"session.style.subtitle" = "How will you fish?";
+"session.confirm.title" = "Ready to Start";
+"session.confirm.subtitle" = "Review your session details";
+"session.location.label" = "Location (Optional)";
+"session.location.placeholder" = "Enter location name...";
+
+/* Live Session */
+"live.tab.recommendations" = "Recommendations";
+"live.tab.log" = "Activity Log";
+"live.tab.conditions" = "Conditions";
+"live.end_session" = "End Session";
+"live.report_bite" = "Report Bite";
+"live.log_catch" = "Log Catch";
+
+/* Actions */
+"action.cancel" = "Cancel";
+"action.done" = "Done";
+"action.save" = "Save";
+"action.back" = "Back";
+"action.next" = "Next";
+"action.close" = "Close";
+
+/* Settings */
+"settings.language.section" = "Language";
+"settings.alerts.section" = "Alerts";
+"settings.alerts.no_bite" = "No Bite Alerts";
+"settings.alerts.pressure" = "Pressure Change Alerts";
+"settings.alerts.threshold" = "Alert Threshold";
+"settings.alerts.threshold.detail" = "%d minutes";
+"settings.session.section" = "Session";
+"settings.session.location" = "Location Services";
+"settings.session.location_request" = "Request Location Access";
+"settings.sensors.section" = "Sensors";
+"settings.sensors.barometer" = "Barometer";
+"settings.sensors.current_pressure" = "Current Pressure";
+"settings.sensor.available" = "Available";
+"settings.sensor.unavailable" = "Unavailable";
+"settings.data.section" = "Data";
+"settings.data.storage" = "Storage";
+"settings.data.local" = "Local Only";
+"settings.data.offline" = "Offline Mode";
+"settings.data.fully_offline" = "Fully Offline";
+"settings.about.section" = "About";
+"settings.about.title" = "About BaitShift";
+"settings.perm.granted" = "Granted";
+"settings.perm.denied" = "Denied";
+"settings.perm.not_requested" = "Not Requested";
+
+/* About */
+"about.title" = "About";
+"about.tagline" = "Smart fishing companion with real-time recommendations";
+"about.feature1" = "Intelligent recommendation engine";
+"about.feature2" = "Real-time barometric pressure monitoring";
+"about.feature3" = "Works completely offline";
+"about.feature4" = "Lure scanner with AI recognition";
+"about.feature5" = "Detailed analytics and insights";
+"about.philosophy" = "BaitShift uses explainable rules and real sensor data to help you fish smarter. No internet required, your data stays on your device.";

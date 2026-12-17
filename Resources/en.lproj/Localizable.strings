@@ -1,0 +1,341 @@
+/* ============================================================
+   BaitShift – Localizable.strings (English)
+   Version: 1.0
+   ============================================================ */
+
+// MARK: - Community
+"nav.community"                   = "Community";
+"community.coming_soon.title"     = "Community Coming Soon";
+"community.coming_soon.subtitle"  = "Sharing catches with other anglers will be available in the next version. Mark catches as public to prepare them.";
+"community.your_public"           = "Your Public Catches";
+
+// MARK: - Navigation Tabs
+"tab.home"      = "Home";
+"tab.journal"   = "Journal";
+"tab.scanner"   = "Scanner";
+"tab.analytics" = "Analytics";
+"tab.settings"  = "Settings";
+
+// MARK: - Navigation Titles
+"nav.home"      = "Home";
+"nav.journal"   = "Journal";
+"nav.scanner"   = "Lure Scanner";
+"nav.analytics" = "Analytics";
+"nav.settings"  = "Settings";
+
+// MARK: - Home Screen
+"home.greeting"         = "Welcome,";
+"home.conditions"       = "Current Conditions";
+"home.start_session"    = "Start Fishing Session";
+"home.recent_sessions"  = "Recent Sessions";
+"home.top_lures"        = "Top Lures";
+"home.catches"          = "catches";
+
+// MARK: - Species
+"species.trout"    = "Trout";
+"species.pike"     = "Pike";
+"species.perch"    = "Perch";
+"species.carp"     = "Carp";
+"species.bream"    = "Bream";
+"species.catfish"  = "Catfish";
+"species.chub"     = "Chub";
+"species.asp"      = "Asp";
+"species.zander"   = "Zander";
+"species.barbel"   = "Barbel";
+"species.other"    = "Other Fish";
+
+// MARK: - Water Types
+"water.lake"       = "Lake";
+"water.reservoir"  = "Reservoir";
+"water.river"      = "River";
+"water.stream"     = "Stream";
+"water.canal"      = "Canal";
+"water.delta"      = "Delta";
+
+// MARK: - Fishing Styles
+"style.spinning"    = "Spinning";
+"style.feeder"      = "Feeder";
+"style.trout_area"  = "Trout Area";
+"style.carp"        = "Carp";
+"style.fly"         = "Fly Fishing";
+"style.jigging"     = "Jigging";
+"style.surf_casting" = "Surfcasting";
+"style.float"       = "Float Fishing";
+
+// MARK: - Lure Types
+"lure.spoon"        = "Spoon";
+"lure.spinner"      = "Spinner";
+"lure.crankbait"    = "Crankbait";
+"lure.soft_plastic" = "Soft Plastic";
+"lure.jerkbait"     = "Jerkbait";
+"lure.popper"       = "Popper";
+"lure.swimbait"     = "Swimbait";
+"lure.jig"          = "Jig";
+"lure.fly"          = "Artificial Fly";
+
+// MARK: - Pressure Trends
+"pressure.trend.rapid_drop"  = "Rapid Drop";
+"pressure.trend.drop"        = "Dropping";
+"pressure.trend.stable"      = "Stable";
+"pressure.trend.rise"        = "Rising";
+"pressure.trend.rapid_rise"  = "Rapid Rise";
+"pressure.trend.unknown"     = "Unknown";
+
+// MARK: - Pressure Categories
+"pressure.cat.very_low"  = "Very Low";
+"pressure.cat.low"       = "Low";
+"pressure.cat.normal"    = "Normal";
+"pressure.cat.high"      = "High";
+"pressure.cat.very_high" = "Very High";
+
+// MARK: - Pressure Implications
+"pressure.impl.very_low"  = "Poor activity. Fish have retreated deep.";
+"pressure.impl.low"       = "Possible feeding window. Monitor the trend.";
+"pressure.impl.normal"    = "Neutral conditions. Apply standard technique.";
+"pressure.impl.high"      = "Reduced activity. Slow retrieve near bottom.";
+"pressure.impl.very_high" = "Fish inactive. Change spot or depth.";
+
+// MARK: - Pressure Alerts
+"alert.pressure.rapid_drop"  = "Pressure dropping rapidly — aggressive feeding window possible.";
+"alert.pressure.drop"        = "Pressure dropping — favorable fishing conditions.";
+"alert.pressure.rise"        = "Pressure rising — fish becoming less active.";
+"alert.pressure.rapid_rise"  = "Pressure rising rapidly — fish retreating to depth.";
+"alert.pressure.stable_long" = "Stable pressure for 4+ hours — predictable conditions.";
+
+// MARK: - Activity Levels
+"activity.very_high" = "Very High Activity";
+"activity.high"      = "High Activity";
+"activity.moderate"  = "Moderate Activity";
+"activity.low"       = "Low Activity";
+"activity.very_low"  = "Very Low Activity";
+
+// MARK: - Time of Day
+"time.dawn"      = "Dawn";
+"time.morning"   = "Morning";
+"time.midday"    = "Midday";
+"time.afternoon" = "Afternoon";
+"time.evening"   = "Evening";
+"time.night"     = "Night";
+
+// MARK: - Seasons
+"season.spring" = "Spring";
+"season.summer" = "Summer";
+"season.autumn" = "Autumn";
+"season.winter" = "Winter";
+
+// MARK: - Water Clarity
+"water.clarity.clear"   = "Clear";
+"water.clarity.murky"   = "Slightly Murky";
+"water.clarity.turbid"  = "Turbid";
+"water.clarity.colored" = "Colored";
+
+// MARK: - Water Level
+"water.level.low"    = "Low";
+"water.level.normal" = "Normal";
+"water.level.high"   = "High";
+"water.level.flood"  = "Flood";
+
+// MARK: - Lure Contrast
+"lure.contrast.natural"    = "Natural";
+"lure.contrast.flashy"     = "Flashy";
+"lure.contrast.very_flashy" = "Very Visible";
+"lure.contrast.contrast"   = "High Contrast";
+
+// MARK: - Recommendation Categories
+"rec.category.lure_change"    = "Change Lure";
+"rec.category.color_change"   = "Change Color";
+"rec.category.retrieve_speed" = "Retrieve Speed";
+"rec.category.depth_change"   = "Change Depth";
+"rec.category.spot_change"    = "Change Spot";
+"rec.category.rig_change"     = "Change Rig";
+"rec.category.wait_see"       = "Wait and See";
+"rec.category.pressure_alert" = "Pressure Alert";
+
+// MARK: - Priority
+"priority.low"    = "Low Priority";
+"priority.medium" = "Medium Priority";
+"priority.high"   = "High Priority";
+"priority.urgent" = "Urgent";
+
+// MARK: - Start Session
+"session.start.title"          = "Start Session";
+"session.species.title"        = "Target Species";
+"session.species.subtitle"     = "Select the fish you are targeting.";
+"session.water.title"          = "Water Type";
+"session.water.subtitle"       = "Where are you fishing?";
+"session.style.title"          = "Fishing Style";
+"session.style.subtitle"       = "Select your main technique.";
+"session.confirm.title"        = "Confirm Session";
+"session.confirm.subtitle"     = "Review details and start the session.";
+"session.location.label"       = "Location (optional)";
+"session.location.placeholder" = "e.g. Snagov Lake, Sector 1";
+"session.start.button"         = "Start Session!";
+"session.end"                  = "End";
+"session.end.confirm.title"    = "End session?";
+"session.end.confirm.message"  = "The session will be saved to your journal with all recorded catches.";
+"session.end.confirm.yes"      = "End Session";
+
+// MARK: - Live Session
+"live.title"               = "Active Session";
+"live.duration"            = "Duration";
+"live.catches"             = "Catches";
+"live.no_bite_min"         = "min no bite";
+"live.tab.recommendations" = "Recommendations";
+"live.tab.log"             = "Log";
+"live.tab.conditions"      = "Conditions";
+"live.recs.empty.title"    = "Good Conditions!";
+"live.recs.empty.subtitle" = "No urgent recommendations. Continue with current technique.";
+"live.action.bite"         = "Bite";
+"live.action.catch"        = "Catch";
+"live.action.no_activity"  = "No Activity";
+"live.action.refresh"      = "Refresh";
+
+// MARK: - Activity Log
+"activity.type.session_started" = "Session started";
+"activity.type.session_ended"   = "Session ended";
+"activity.type.bite"            = "Bite reported";
+"activity.type.catch"           = "Catch logged";
+"activity.type.no_activity"     = "No activity";
+"activity.type.weather_updated" = "Weather conditions updated";
+"activity.type.recommendation"  = "Recommendation generated";
+"activity.type.spot_changed"    = "Spot changed";
+
+// MARK: - Conditions
+"conditions.pressure"    = "Atmospheric Pressure";
+"conditions.weather"     = "Weather Conditions";
+"conditions.add_weather" = "Add Weather Conditions";
+
+// MARK: - Weather Input
+"weather.title"          = "Weather Conditions";
+"weather.cloudiness"     = "Cloud Cover";
+"weather.wind"           = "Wind";
+"weather.water_clarity"  = "Water Clarity";
+"weather.water_temp"     = "Water Temperature";
+"weather.recent_rain"    = "Recent Rain";
+"weather.water_level"    = "Water Level";
+
+// MARK: - No Activity Banner
+"banner.no_activity.title"  = "No Activity!";
+"banner.no_activity.detail" = "%d minutes without a bite. Change your tactics.";
+
+// MARK: - Catch Logging
+"catch.log.title"         = "Log Catch";
+"catch.log.save"          = "Save";
+"catch.species"           = "Species";
+"catch.lure_used"         = "Lure Used";
+"catch.lure_placeholder"  = "e.g. Mepps Aglia #3";
+"catch.lure_color"        = "Lure Color";
+"catch.color_placeholder" = "e.g. Silver, Chartreuse";
+"catch.weight_kg"         = "Weight (kg)";
+"catch.length_cm"         = "Length (cm)";
+"catch.notes"             = "Notes";
+"catch.notes_placeholder" = "Additional observations...";
+"catch.share_public"      = "Share publicly";
+
+// MARK: - Journal
+"journal.search"          = "Search session...";
+"journal.filter.title"    = "Filter";
+"journal.filter.all"      = "All Species";
+"journal.filter.species"  = "Filter by Species";
+"journal.empty.title"     = "Empty Journal";
+"journal.empty.subtitle"  = "Start your first fishing session and catches will appear here.";
+"journal.bites"           = "bites";
+"journal.catches"         = "catches";
+"journal.water_type"      = "water type";
+"journal.catches_list"    = "Recorded Catches";
+
+// MARK: - Analytics
+"analytics.total_catches"          = "Total Catches";
+"analytics.total_sessions"         = "Total Sessions";
+"analytics.this_month"             = "This Month";
+"analytics.catch_rate"             = "Catch Rate";
+"analytics.by_species"             = "By Species";
+"analytics.pressure_success"       = "Success by Pressure Trend";
+"analytics.pressure_success.subtitle" = "Which pressure trend brought you the most catches";
+"analytics.top_lures"              = "Top Lures";
+"analytics.by_time"                = "By Time of Day";
+"analytics.by_season"              = "By Season";
+
+// MARK: - Scanner
+"scanner.placeholder"            = "Photograph a lure or lure box";
+"scanner.camera"                 = "Camera";
+"scanner.gallery"                = "Gallery";
+"scanner.analyzing"              = "Analyzing image...";
+"scanner.result.title"           = "Lure Analysis";
+"scanner.lure_type"              = "Lure Type";
+"scanner.size"                   = "Estimated Size";
+"scanner.flashiness"             = "Visibility";
+"scanner.presentation"           = "Presentation";
+"scanner.colors"                 = "Detected Colors";
+"scanner.recommendations"        = "Recommendations Based on Lure";
+"scanner.instructions.title"     = "Visual Lure Analysis";
+"scanner.instructions.subtitle"  = "Photograph a lure or box to receive recommendations adapted to current conditions.";
+"scanner.step1"                  = "Photograph the lure or lure box";
+"scanner.step2"                  = "Local AI analyzes type, color, and size";
+"scanner.step3"                  = "Receive recommendations adapted to current conditions";
+
+// MARK: - Settings
+"settings.language.section"           = "Language";
+"settings.alerts.section"             = "Alerts";
+"settings.alerts.no_bite"             = "No-Bite Alert";
+"settings.alerts.pressure"            = "Pressure Change Alert";
+"settings.alerts.threshold"           = "Alert Threshold";
+"settings.alerts.threshold.detail"    = "Alert after %d minutes without activity";
+"settings.session.section"            = "Session";
+"settings.session.location"           = "Location Permission";
+"settings.session.location_request"   = "Request Location Access";
+"settings.sensors.section"            = "Sensors";
+"settings.sensors.barometer"          = "Barometer";
+"settings.sensors.current_pressure"   = "Current Pressure";
+"settings.sensor.available"           = "Available";
+"settings.sensor.unavailable"         = "Unavailable";
+"settings.data.section"               = "Data";
+"settings.data.storage"               = "Data Storage";
+"settings.data.local"                 = "Local (offline)";
+"settings.data.offline"               = "Offline Mode";
+"settings.data.fully_offline"         = "Fully Offline";
+"settings.perm.granted"               = "Granted";
+"settings.perm.denied"                = "Denied";
+"settings.perm.not_requested"         = "Not Requested";
+"settings.about.section"              = "About";
+"settings.about.title"                = "About BaitShift";
+
+// MARK: - About
+"about.title"     = "About BaitShift";
+"about.tagline"   = "Your intelligent fishing copilot based on real science.";
+"about.feature1"  = "Rule-based recommendation engine, not random AI";
+"about.feature2"  = "Real-time atmospheric pressure monitoring";
+"about.feature3"  = "Works completely offline";
+"about.feature4"  = "Visual lure analysis with Vision Framework";
+"about.feature5"  = "Statistics and session history";
+"about.philosophy" = "BaitShift does not invent advice. Every recommendation has a scientific basis or foundation in verified fishing technique.";
+
+// MARK: - Actions
+"action.cancel" = "Cancel";
+"action.save"   = "Save";
+"action.back"   = "Back";
+"action.next"   = "Next";
+"action.close"  = "Close";
+"action.update" = "Update";
+
+// MARK: - Durations
+"duration.30min" = "30 minutes";
+"duration.1hr"   = "1 hour";
+"duration.2hr"   = "2 hours";
+
+// MARK: - Pressure Sensor Detail View
+"sensor.chart.title"       = "Pressure Graph";
+"sensor.chart.no_data"     = "Not enough data for the selected time window";
+"sensor.readings.count"    = "readings";
+"sensor.stat.change"       = "Total Change";
+"sensor.stat.rate"         = "Rate / Hour";
+"sensor.stat.min"          = "Minimum";
+"sensor.stat.max"          = "Maximum";
+
+// MARK: - Pressure Trend Implications
+"pressure.implication.rapid_drop"  = "Pressure dropping fast. Predatory fish enter a brief aggressive feeding window. Act now.";
+"pressure.implication.drop"        = "Pressure falling. Increased activity likely. Switch to high-vibration lures.";
+"pressure.implication.stable"      = "Pressure stable. Neutral conditions — apply standard technique for species and season.";
+"pressure.implication.rise"        = "Pressure rising. Fish become more selective. Go deeper and downsize your lure.";
+"pressure.implication.rapid_rise"  = "Pressure rising fast. Low activity — fish retreat to depth. Use longer pauses between retrieves.";
+"pressure.implication.unknown"     = "Trend unknown. Insufficient data for analysis.";

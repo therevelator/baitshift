@@ -1,0 +1,20 @@
+PODS:
+  - MediaPipeTasksGenAI (0.10.35):
+    - MediaPipeTasksGenAIC (= 0.10.35)
+  - MediaPipeTasksGenAIC (0.10.35)
+
+DEPENDENCIES:
+  - MediaPipeTasksGenAI
+
+SPEC REPOS:
+  trunk:
+    - MediaPipeTasksGenAI
+    - MediaPipeTasksGenAIC
+
+SPEC CHECKSUMS:
+  MediaPipeTasksGenAI: e311d919ab79b2e615e381b65ad271b2c2617312
+  MediaPipeTasksGenAIC: fee4ffd93e57fd2022287bcce0340b3c68b537be
+
+PODFILE CHECKSUM: 2b6d705a7577e935d02992d253a6ad094c5d2e4b
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,126 @@
+/* Navigation */
+"nav.home" = "Acasă";
+"nav.settings" = "Setări";
+
+/* Tabs */
+"tab.home" = "Acasă";
+"tab.journal" = "Jurnal";
+"tab.scanner" = "Scanner";
+"tab.analytics" = "Analiză";
+"tab.settings" = "Setări";
+
+/* Home */
+"home.greeting" = "Bine ai venit";
+"home.conditions" = "Condiții Curente";
+"home.start_session" = "Începe Sesiune de Pescuit";
+"home.recent_sessions" = "Sesiuni Recente";
+"home.top_lures" = "Momeli Populare";
+"home.catches" = "Capturi";
+
+/* Time */
+"time.dawn" = "Zori";
+"time.morning" = "Dimineață";
+"time.day" = "Zi";
+"time.evening" = "Seară";
+"time.night" = "Noapte";
+"time.dusk" = "Amurg";
+
+/* Season */
+"season.spring" = "Primăvară";
+"season.summer" = "Vară";
+"season.autumn" = "Toamnă";
+"season.winter" = "Iarnă";
+
+/* Pressure */
+"pressure.trend.rising" = "Crește";
+"pressure.trend.stable" = "Stabil";
+"pressure.trend.falling" = "Scade";
+
+/* Species */
+"species.pike" = "Știucă";
+"species.perch" = "Biban";
+"species.zander" = "Șalău";
+"species.catfish" = "Somn";
+"species.carp" = "Crap";
+"species.trout" = "Păstrăv";
+"species.bass" = "Biban american";
+
+/* Water Type */
+"water.lake" = "Lac";
+"water.river" = "Râu";
+"water.pond" = "Iaz";
+"water.reservoir" = "Baraj";
+"water.stream" = "Pârâu";
+
+/* Fishing Style */
+"style.spinning" = "Spinning";
+"style.float" = "Plută";
+"style.bottom" = "Fund";
+"style.trolling" = "Trolling";
+"style.fly" = "Muscă";
+
+/* Session */
+"session.start.title" = "Începe Sesiune";
+"session.start.button" = "Începe Pescuitul";
+"session.species.title" = "Specie Țintă";
+"session.species.subtitle" = "Ce pescuiești?";
+"session.water.title" = "Tip Apă";
+"session.water.subtitle" = "Unde pescuiești?";
+"session.style.title" = "Stil Pescuit";
+"session.style.subtitle" = "Cum vei pescui?";
+"session.confirm.title" = "Gata de Start";
+"session.confirm.subtitle" = "Verifică detaliile sesiunii";
+"session.location.label" = "Locație (Opțional)";
+"session.location.placeholder" = "Introdu numele locației...";
+
+/* Live Session */
+"live.tab.recommendations" = "Recomandări";
+"live.tab.log" = "Jurnal Activitate";
+"live.tab.conditions" = "Condiții";
+"live.end_session" = "Termină Sesiune";
+"live.report_bite" = "Raportează Mușcătură";
+"live.log_catch" = "Înregistrează Captură";
+
+/* Actions */
+"action.cancel" = "Anulează";
+"action.done" = "Gata";
+"action.save" = "Salvează";
+"action.back" = "Înapoi";
+"action.next" = "Înainte";
+"action.close" = "Închide";
+
+/* Settings */
+"settings.language.section" = "Limbă";
+"settings.alerts.section" = "Alerte";
+"settings.alerts.no_bite" = "Alerte Lipsă Mușcătură";
+"settings.alerts.pressure" = "Alerte Schimbare Presiune";
+"settings.alerts.threshold" = "Prag Alertă";
+"settings.alerts.threshold.detail" = "%d minute";
+"settings.session.section" = "Sesiune";
+"settings.session.location" = "Servicii Locație";
+"settings.session.location_request" = "Solicită Acces Locație";
+"settings.sensors.section" = "Senzori";
+"settings.sensors.barometer" = "Barometru";
+"settings.sensors.current_pressure" = "Presiune Curentă";
+"settings.sensor.available" = "Disponibil";
+"settings.sensor.unavailable" = "Indisponibil";
+"settings.data.section" = "Date";
+"settings.data.storage" = "Stocare";
+"settings.data.local" = "Doar Local";
+"settings.data.offline" = "Mod Offline";
+"settings.data.fully_offline" = "Complet Offline";
+"settings.about.section" = "Despre";
+"settings.about.title" = "Despre BaitShift";
+"settings.perm.granted" = "Acordat";
+"settings.perm.denied" = "Refuzat";
+"settings.perm.not_requested" = "Nesolicitată";
+
+/* About */
+"about.title" = "Despre";
+"about.tagline" = "Companion inteligent de pescuit cu recomandări în timp real";
+"about.feature1" = "Motor de recomandări inteligent";
+"about.feature2" = "Monitorizare presiune barometrică în timp real";
+"about.feature3" = "Funcționează complet offline";
+"about.feature4" = "Scanner momeli cu recunoaștere AI";
+"about.feature5" = "Analiză detaliată și perspective";
+"about.philosophy" = "BaitShift folosește reguli explicabile și date reale de la senzori pentru a te ajuta să pescuiești mai inteligent. Nu necesită internet, datele tale rămân pe dispozitiv.";

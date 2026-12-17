@@ -1,0 +1,25 @@
+# BaitShift — on-device Gemma via MediaPipe LLM Inference.
+#
+# Usage:
+#   sudo gem install cocoapods      # if you don't have CocoaPods
+#   cd ~/Desktop/BaitShift/BaitShift
+#   pod install
+#   open BaitShift.xcworkspace      # from now on use the WORKSPACE, not the .xcodeproj
+#
+# LlmInference lives in MediaPipeTasksGenAI (NOT MediaPipeTasksText).
+
+platform :ios, '16.0'
+
+target 'BaitShift' do
+  use_frameworks!
+
+  pod 'MediaPipeTasksGenAI'
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+    end
+  end
+end

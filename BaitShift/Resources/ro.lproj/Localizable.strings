@@ -1,0 +1,324 @@
+/* ============================================================
+   BaitShift – Localizable.strings (Romanian – limbă implicită)
+   Versiune: 1.0
+   ============================================================ */
+
+// MARK: - Community
+"nav.community"                   = "Comunitate";
+"community.coming_soon.title"     = "Comunitatea vine curând";
+"community.coming_soon.subtitle"  = "Partajarea capturilor cu alți pescari va fi disponibilă în versiunea următoare. Marchează capturile ca publice pentru a le pregăti.";
+"community.your_public"           = "Capturile tale publice";
+
+// MARK: - Navigation Tabs
+"tab.home"      = "Acasă";
+"tab.journal"   = "Jurnal";
+"tab.scanner"   = "Scanner";
+"tab.analytics" = "Statistici";
+"tab.settings"  = "Setări";
+
+// MARK: - Navigation Titles
+"nav.home"      = "Acasă";
+"nav.journal"   = "Jurnal";
+"nav.scanner"   = "Scanner Năluci";
+"nav.analytics" = "Statistici";
+"nav.settings"  = "Setări";
+
+// MARK: - Home Screen
+"home.greeting"         = "Bun venit,";
+"home.conditions"       = "Condiții actuale";
+"home.start_session"    = "Pornește sesiunea";
+"home.recent_sessions"  = "Sesiuni recente";
+"home.top_lures"        = "Năluci de top";
+"home.catches"          = "capturi";
+
+// MARK: - Species
+"species.trout"    = "Păstrăv";
+"species.pike"     = "Știucă";
+"species.perch"    = "Biban";
+"species.carp"     = "Crap";
+"species.bream"    = "Plătică";
+"species.catfish"  = "Somn";
+"species.chub"     = "Clean";
+"species.asp"      = "Avat";
+"species.zander"   = "Șalău";
+"species.barbel"   = "Mreană";
+"species.other"    = "Alt pește";
+
+// MARK: - Water Types
+"water.lake"       = "Lac";
+"water.reservoir"  = "Iaz / Baraj";
+"water.river"      = "Râu";
+"water.stream"     = "Pârâu";
+"water.canal"      = "Canal";
+"water.delta"      = "Deltă";
+
+// MARK: - Fishing Styles
+"style.spinning"    = "Spinning";
+"style.feeder"      = "Feeder";
+"style.trout_area"  = "Zonă de păstrăv";
+"style.carp"        = "Crap";
+"style.fly"         = "Muscă";
+"style.jigging"     = "Jig";
+"style.surf_casting" = "Surfcasting";
+"style.float"       = "Plută";
+
+// MARK: - Lure Types
+"lure.spoon"        = "Lingurița";
+"lure.spinner"      = "Rotativă";
+"lure.crankbait"    = "Vobbler";
+"lure.soft_plastic" = "Naluluire moale";
+"lure.jerkbait"     = "Jerkbait";
+"lure.popper"       = "Popper";
+"lure.swimbait"     = "Swimbait";
+"lure.jig"          = "Jig";
+"lure.fly"          = "Muscă artificială";
+
+// MARK: - Pressure Trends
+"pressure.trend.rapid_drop"  = "Scădere rapidă";
+"pressure.trend.drop"        = "Scădere";
+"pressure.trend.stable"      = "Stabilă";
+"pressure.trend.rise"        = "Creștere";
+"pressure.trend.rapid_rise"  = "Creștere rapidă";
+"pressure.trend.unknown"     = "Necunoscută";
+
+// MARK: - Pressure Categories
+"pressure.cat.very_low"  = "Foarte scăzută";
+"pressure.cat.low"       = "Scăzută";
+"pressure.cat.normal"    = "Normală";
+"pressure.cat.high"      = "Ridicată";
+"pressure.cat.very_high" = "Foarte ridicată";
+
+// MARK: - Pressure Implications for Fishing
+"pressure.impl.very_low"  = "Activitate slabă. Peștii s-au retras adânc.";
+"pressure.impl.low"       = "Posibilă fereastră de hrănire. Monitorizează tendința.";
+"pressure.impl.normal"    = "Condiții neutre. Aplică tehnica standard.";
+"pressure.impl.high"      = "Activitate redusă. Recuperare lentă lângă substrat.";
+"pressure.impl.very_high" = "Peștii inactivi. Schimbă locul sau adâncimea.";
+
+// MARK: - Pressure Alerts
+"alert.pressure.rapid_drop"  = "Presiunea scade rapid — fereastră de hrănire agresivă posibilă.";
+"alert.pressure.drop"        = "Presiunea scade — condiții favorabile de pescuit.";
+"alert.pressure.rise"        = "Presiunea crește — peștii devin mai puțin activi.";
+"alert.pressure.rapid_rise"  = "Presiunea crește rapid — peștii se retrag în adânc.";
+"alert.pressure.stable_long" = "Presiune stabilă de 4+ ore — condiții predictibile.";
+
+// MARK: - Activity Levels
+"activity.very_high" = "Activitate foarte ridicată";
+"activity.high"      = "Activitate ridicată";
+"activity.moderate"  = "Activitate moderată";
+"activity.low"       = "Activitate scăzută";
+"activity.very_low"  = "Activitate foarte scăzută";
+
+// MARK: - Time of Day
+"time.dawn"      = "Zorii zilei";
+"time.morning"   = "Dimineața";
+"time.midday"    = "Prânz";
+"time.afternoon" = "După-amiaza";
+"time.evening"   = "Seara";
+"time.night"     = "Noaptea";
+
+// MARK: - Seasons
+"season.spring" = "Primăvară";
+"season.summer" = "Vară";
+"season.autumn" = "Toamnă";
+"season.winter" = "Iarnă";
+
+// MARK: - Water Clarity
+"water.clarity.clear"   = "Clară";
+"water.clarity.murky"   = "Tulbure ușor";
+"water.clarity.turbid"  = "Tulbure puternic";
+"water.clarity.colored" = "Colorată";
+
+// MARK: - Water Level
+"water.level.low"    = "Scăzut";
+"water.level.normal" = "Normal";
+"water.level.high"   = "Ridicat";
+"water.level.flood"  = "Viitură";
+
+// MARK: - Lure Contrast
+"lure.contrast.natural"    = "Natural";
+"lure.contrast.flashy"     = "Flashy";
+"lure.contrast.very_flashy" = "Foarte vizibil";
+"lure.contrast.contrast"   = "Contrast mare";
+
+// MARK: - Recommendation Categories
+"rec.category.lure_change"    = "Schimbă năluca";
+"rec.category.color_change"   = "Schimbă culoarea";
+"rec.category.retrieve_speed" = "Viteza de recuperare";
+"rec.category.depth_change"   = "Schimbă adâncimea";
+"rec.category.spot_change"    = "Schimbă locul";
+"rec.category.rig_change"     = "Schimbă montajul";
+"rec.category.wait_see"       = "Așteaptă";
+"rec.category.pressure_alert" = "Alertă presiune";
+
+// MARK: - Priority
+"priority.low"    = "Prioritate redusă";
+"priority.medium" = "Prioritate medie";
+"priority.high"   = "Prioritate ridicată";
+"priority.urgent" = "Urgent";
+
+// MARK: - Start Session
+"session.start.title"         = "Pornire sesiune";
+"session.species.title"       = "Specia țintă";
+"session.species.subtitle"    = "Selectează peștele pe care vrei să îl prindă.";
+"session.water.title"         = "Tipul apei";
+"session.water.subtitle"      = "Unde pescuiești?";
+"session.style.title"         = "Stilul de pescuit";
+"session.style.subtitle"      = "Selectează tehnica principală.";
+"session.confirm.title"       = "Confirmă sesiunea";
+"session.confirm.subtitle"    = "Verifică detaliile și pornește sesiunea.";
+"session.location.label"      = "Locație (opțional)";
+"session.location.placeholder" = "ex: Lacul Snagov, Baza 1";
+"session.start.button"        = "Pornește sesiunea!";
+"session.end"                 = "Termină";
+"session.end.confirm.title"   = "Termini sesiunea?";
+"session.end.confirm.message" = "Sesiunea va fi salvată în jurnal cu toate capturile înregistrate.";
+"session.end.confirm.yes"     = "Termină sesiunea";
+
+// MARK: - Live Session
+"live.title"              = "Sesiune activă";
+"live.duration"           = "Durată";
+"live.catches"            = "Capturi";
+"live.no_bite_min"        = "min fără mușcătură";
+"live.tab.recommendations" = "Recomandări";
+"live.tab.log"            = "Jurnal";
+"live.tab.conditions"     = "Condiții";
+"live.recs.empty.title"   = "Condiții bune!";
+"live.recs.empty.subtitle" = "Nu sunt recomandări urgente. Continuă cu tehnica curentă.";
+"live.action.bite"        = "Mușcătură";
+"live.action.catch"       = "Captură";
+"live.action.no_activity" = "Fără activitate";
+"live.action.refresh"     = "Actualizează";
+
+// MARK: - Activity Log
+"activity.type.session_started" = "Sesiune pornită";
+"activity.type.session_ended"   = "Sesiune terminată";
+"activity.type.bite"            = "Mușcătură raportată";
+"activity.type.catch"           = "Captură înregistrată";
+"activity.type.no_activity"     = "Fără activitate";
+"activity.type.weather_updated" = "Condiții meteo actualizate";
+"activity.type.recommendation"  = "Recomandare generată";
+"activity.type.spot_changed"    = "Loc schimbat";
+
+// MARK: - Conditions
+"conditions.pressure"         = "Presiunea atmosferică";
+"conditions.weather"          = "Condiții meteo";
+"conditions.add_weather"      = "Adaugă condiții meteo";
+
+// MARK: - Weather Input
+"weather.title"          = "Condiții meteo";
+"weather.cloudiness"     = "Nebulozitate";
+"weather.wind"           = "Vânt";
+"weather.water_clarity"  = "Claritatea apei";
+"weather.water_temp"     = "Temperatura apei";
+"weather.recent_rain"    = "Ploaie recentă";
+"weather.water_level"    = "Nivelul apei";
+
+// MARK: - No Activity Banner
+"banner.no_activity.title"  = "Fără activitate!";
+"banner.no_activity.detail" = "%d minute fără mușcătură. Schimbă tactica.";
+
+// MARK: - Catch Logging
+"catch.log.title"         = "Înregistrează captura";
+"catch.log.save"          = "Salvează";
+"catch.species"           = "Specia";
+"catch.lure_used"         = "Năluca folosită";
+"catch.lure_placeholder"  = "ex: Mepps Aglia nr. 3";
+"catch.lure_color"        = "Culoarea năluci";
+"catch.color_placeholder" = "ex: Argintiu, Chartreuse";
+"catch.weight_kg"         = "Greutate (kg)";
+"catch.length_cm"         = "Lungime (cm)";
+"catch.notes"             = "Notițe";
+"catch.notes_placeholder" = "Observații suplimentare...";
+"catch.share_public"      = "Partajează public";
+
+// MARK: - Journal
+"journal.search"          = "Caută sesiune...";
+"journal.filter.title"    = "Filtrează";
+"journal.filter.all"      = "Toate speciile";
+"journal.filter.species"  = "Filtrează după specie";
+"journal.empty.title"     = "Jurnal gol";
+"journal.empty.subtitle"  = "Pornește prima ta sesiune de pescuit și capturile vor apărea aici.";
+"journal.bites"           = "mușcături";
+"journal.catches"         = "capturi";
+"journal.water_type"      = "tip apă";
+"journal.catches_list"    = "Capturi înregistrate";
+
+// MARK: - Analytics
+"analytics.total_catches"          = "Total capturi";
+"analytics.total_sessions"         = "Total sesiuni";
+"analytics.this_month"             = "Luna aceasta";
+"analytics.catch_rate"             = "Rată capturi";
+"analytics.by_species"             = "Pe specie";
+"analytics.pressure_success"       = "Succes pe tendința presiunii";
+"analytics.pressure_success.subtitle" = "Ce tendință de presiune ți-a adus cele mai multe capturi";
+"analytics.top_lures"              = "Năluci de top";
+"analytics.by_time"                = "Pe interval orar";
+"analytics.by_season"              = "Pe sezon";
+
+// MARK: - Scanner
+"scanner.placeholder"            = "Fotografiează o naluluire sau o cutie de năluci";
+"scanner.camera"                 = "Cameră";
+"scanner.gallery"                = "Galerie";
+"scanner.analyzing"              = "Analizez imaginea...";
+"scanner.result.title"           = "Analiză naluluire";
+"scanner.lure_type"              = "Tip naluluire";
+"scanner.size"                   = "Mărime estimată";
+"scanner.flashiness"             = "Vizibilitate";
+"scanner.presentation"           = "Prezentare";
+"scanner.colors"                 = "Culori detectate";
+"scanner.recommendations"        = "Recomandări bazate pe naluluire";
+"scanner.instructions.title"     = "Analiză vizuală năluci";
+"scanner.instructions.subtitle"  = "Fotografiează o naluluire sau o cutie pentru a primi recomandări adaptate condițiilor actuale.";
+"scanner.step1"                  = "Fotografiază năluca sau cutia de năluci";
+"scanner.step2"                  = "AI-ul local analizează tipul, culoarea și mărimea";
+"scanner.step3"                  = "Primești recomandări adaptate condițiilor actuale";
+
+// MARK: - Settings
+"settings.language.section"           = "Limbă";
+"settings.alerts.section"             = "Alerte";
+"settings.alerts.no_bite"             = "Alertă fără mușcătură";
+"settings.alerts.pressure"            = "Alertă schimbare presiune";
+"settings.alerts.threshold"           = "Prag alertă";
+"settings.alerts.threshold.detail"    = "Alertă după %d minute fără activitate";
+"settings.session.section"            = "Sesiune";
+"settings.session.location"           = "Permisiune locație";
+"settings.session.location_request"   = "Cere acces la locație";
+"settings.sensors.section"            = "Senzori";
+"settings.sensors.barometer"          = "Barometru";
+"settings.sensors.current_pressure"   = "Presiunea curentă";
+"settings.sensor.available"           = "Disponibil";
+"settings.sensor.unavailable"         = "Nedisponibil";
+"settings.data.section"               = "Date";
+"settings.data.storage"               = "Stocare date";
+"settings.data.local"                 = "Local (offline)";
+"settings.data.offline"               = "Mod offline";
+"settings.data.fully_offline"         = "Complet offline";
+"settings.perm.granted"               = "Acordat";
+"settings.perm.denied"                = "Refuzat";
+"settings.perm.not_requested"         = "Nesolicitatat";
+"settings.about.section"              = "Despre";
+"settings.about.title"                = "Despre BaitShift";
+
+// MARK: - About
+"about.title"     = "Despre BaitShift";
+"about.tagline"   = "Copilotul tău inteligent de pescuit bazat pe știință reală.";
+"about.feature1"  = "Motor de recomandări bazat pe reguli, nu AI aleatoriu";
+"about.feature2"  = "Monitorizare presiune atmosferică în timp real";
+"about.feature3"  = "Funcționează complet offline";
+"about.feature4"  = "Analiză vizuală năluci cu Vision Framework";
+"about.feature5"  = "Statistici și istoricul sesiunilor tale";
+"about.philosophy" = "BaitShift nu inventează sfaturi. Fiecare recomandare are o bază știintifică sau un fundament în tehnica verificată de pescuit.";
+
+// MARK: - Actions
+"action.cancel" = "Anulează";
+"action.save"   = "Salvează";
+"action.back"   = "Înapoi";
+"action.next"   = "Înainte";
+"action.close"  = "Închide";
+"action.update" = "Actualizează";
+
+// MARK: - Durations
+"duration.30min" = "30 minute";
+"duration.1hr"   = "1 oră";
+"duration.2hr"   = "2 ore";
